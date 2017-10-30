@@ -75,7 +75,7 @@ ifneq ($(TARGET_DISABLE_DASH), true)
 endif
 
 # Video platform properties file
-PRODUCT_COPY_FILES += hardware/qcom/media/conf_files/sdm845/system_properties.xml:$(TARGET_COPY_OUT_VENDOR)/etc/system_properties.xml
+#PRODUCT_COPY_FILES += hardware/qcom/media/conf_files/sdm845/system_properties.xml:$(TARGET_COPY_OUT_VENDOR)/etc/system_properties.xml
 
 # Video codec configuration files
 ifeq ($(TARGET_ENABLE_QC_AV_ENHANCEMENTS), true)
@@ -244,7 +244,7 @@ PRODUCT_PROPERTY_OVERRIDES += rild.libpath=/vendor/lib64/libril-qc-hal-qmi.so
 #Enable QTI KEYMASTER and GATEKEEPER HIDLs
 KMGK_USE_QTI_SERVICE := true
 
-DEVICE_PACKAGE_OVERLAYS += device/qcom/sdm845/overlay
+#DEVICE_PACKAGE_OVERLAYS += device/qcom/sdm845/overlay
 
 #VR
 PRODUCT_PACKAGES += android.hardware.vr@1.0-impl \
