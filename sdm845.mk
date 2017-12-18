@@ -265,7 +265,6 @@ TARGET_USES_QTIC := false
 TARGET_USES_QTIC_EXTENSION := false
 SDM845_DISABLE_MODULE := true
 PRODUCT_VENDOR_KERNEL_HEADERS := device/google/crosshatch/sdm845/kernel-headers
-
 # -----------------------------------------------------------------------------------
 # Audio configuration file
 
@@ -450,5 +449,3 @@ PRODUCT_PACKAGES += \
 	android.hardware.soundtrigger@2.0-impl
 
 # ---- Audio End -----------------------------------------------------------
-
-PRODUCT_COMPILE_WITH_JACK := true
