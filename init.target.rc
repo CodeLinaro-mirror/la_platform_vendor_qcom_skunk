@@ -28,7 +28,7 @@
 #
 
 on early-init
-    exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules pinctrl-wcd wcd-dsp-glink snd-soc-wcd-spi snd-soc-sdm845
+    exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules pinctrl-wcd wcd-dsp-glink snd-soc-wcd-spi snd-soc-sdm845 qca_cld3_wlan
     write /proc/sys/kernel/sched_boost 1
     symlink /data/tombstones /tombstones
 on init
@@ -100,9 +100,6 @@ on boot
     mkdir /persist/speccfg 0770 system system
     chmod 0660 /persist/speccfg/spec
     chown system system /persist/speccfg/spec
-
-#Load WLAN driver
-    insmod /vendor/lib/modules/qca_cld3_wlan.ko
 
 #start camera server as daemon
 #service qcamerasvr /system/bin/mm-qcamera-daemon
