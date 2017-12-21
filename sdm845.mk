@@ -452,3 +452,6 @@ PRODUCT_PACKAGES += \
 	android.hardware.soundtrigger@2.0-impl
 
 # ---- Audio End -----------------------------------------------------------
+
+#Enable WIFI AWARE FEATURE
+WIFI_HIDL_FEATURE_AWARE := true
