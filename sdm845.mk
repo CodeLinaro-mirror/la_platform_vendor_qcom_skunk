@@ -267,7 +267,6 @@ TARGET_SCVE_DISABLED := true
 TARGET_USES_QTIC := false
 TARGET_USES_QTIC_EXTENSION := false
 SDM845_DISABLE_MODULE := true
-PRODUCT_VENDOR_KERNEL_HEADERS := device/google/crosshatch/sdm845/kernel-headers
 # -----------------------------------------------------------------------------------
 # Audio configuration file
 
