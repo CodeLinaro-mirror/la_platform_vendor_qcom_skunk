@@ -335,7 +335,8 @@ PRODUCT_COPY_FILES += \
 #XML Audio configuration files
 ifeq ($(USE_XML_AUDIO_POLICY_CONF), 1)
 PRODUCT_COPY_FILES += \
-    $(TOPDIR)device/qcom/sdm845/audio_policy_configuration.xml:system/etc/audio_policy_configuration.xml
+    $(TOPDIR)device/qcom/sdm845/audio_policy_configuration.xml:system/etc/audio_policy_configuration.xml \
+    $(TOPDIR)device/qcom/sdm845/audio_policy_a2dp_offload_configuration.xml:system/etc/audio_policy_a2dp_offload_configuration.xml
 
 PRODUCT_COPY_FILES += \
     $(TOPDIR)frameworks/av/services/audiopolicy/config/a2dp_audio_policy_configuration.xml:/system/etc/a2dp_audio_policy_configuration.xml \
