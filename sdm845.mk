@@ -337,9 +337,9 @@ PRODUCT_COPY_FILES += \
     device/qcom/sdm845/audio_output_policy.conf:$(TARGET_COPY_OUT_VENDOR)/etc/audio_output_policy.conf \
     device/qcom/sdm845/audio_effects.conf:$(TARGET_COPY_OUT_VENDOR)/etc/audio_effects.conf \
     device/qcom/sdm845/mixer_paths_tavil.xml:system/etc/mixer_paths_tavil.xml \
-    device/qcom/sdm845/sound_trigger_mixer_paths.xml:system/etc/sound_trigger_mixer_paths.xml \
-    device/qcom/sdm845/sound_trigger_mixer_paths_wcd9340.xml:system/etc/sound_trigger_mixer_paths_wcd9340.xml \
-    device/qcom/sdm845/sound_trigger_platform_info.xml:system/etc/sound_trigger_platform_info.xml \
+    device/qcom/sdm845/sound_trigger_mixer_paths.xml:vendor/etc/sound_trigger_mixer_paths.xml \
+    device/qcom/sdm845/sound_trigger_mixer_paths_wcd9340.xml:vendor/etc/sound_trigger_mixer_paths_wcd9340.xml \
+    device/qcom/sdm845/sound_trigger_platform_info.xml:vendor/etc/sound_trigger_platform_info.xml \
     device/qcom/sdm845/graphite_ipc_platform_info.xml:system/etc/graphite_ipc_platform_info.xml \
     device/qcom/sdm845/audio_platform_info.xml:system/etc/audio_platform_info.xml
 
