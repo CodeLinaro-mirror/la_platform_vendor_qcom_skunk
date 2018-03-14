@@ -809,6 +809,15 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
         <version>1.0</version>
         <interface>
             <name>IContexthub</name>
+        </interface>
+    </hal>
+    <!-- Codec2 HAl service -->
+    <hal format="hidl">
+        <name>hardware.google.media.c2</name>
+        <transport>hwbinder</transport>
+        <version>1.0</version>
+        <interface>
+            <name>IComponentStore</name>
             <instance>default</instance>
         </interface>
     </hal>
