@@ -311,6 +311,7 @@ AUDIO_FEATURE_ENABLED_DEV_ARBI := true
 AUDIO_FEATURE_ENABLED_MULTI_VOICE_SESSIONS := true
 AUDIO_FEATURE_ENABLED_USB_TUNNEL := true
 AUDIO_FEATURE_ENABLED_SND_MONITOR := true
+AUDIO_FEATURE_ENABLED_A2DP_OFFLOAD := true
 ##AUDIO_FEATURE_FLAGS
 
 #Audio Specific device overlays
@@ -435,6 +436,18 @@ audio.parser.ip.buffer.size=262144
 #enable hw aac encoder by default
 PRODUCT_PROPERTY_OVERRIDES += \
 qcom.hw.aac.encoder=true
+
+# Enable A2DP offload
+PRODUCT_PROPERTY_OVERRIDES += \
+persist.bluetooth.a2dp_offload.enable=true
+
+# Vendor property for enable A2DP offload
+PRODUCT_PROPERTY_OVERRIDES += \
+persist.vendor.bluetooth.a2dp_offload.enable=true
+
+# A2DP offload DSP supported encoder list
+PRODUCT_PROPERTY_OVERRIDES += \
+persist.bluetooth.a2dp_offload.cap=sbc-aac-aptx-aptxhd-ldac
 
 # for HIDL related packages
 PRODUCT_PACKAGES += \
