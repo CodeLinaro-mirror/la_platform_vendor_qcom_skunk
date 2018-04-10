@@ -69,6 +69,7 @@ on post-fs-data
     mkdir /persist/qti_fp 0700 system system
     mkdir /data/misc/seemp 0700 system system
     mkdir /data/vendor/tloc 0700 system drmrpc
+    mkdir /data/vendor/wifi/wlan_logs 0770 wifi wifi
 
 # For cpusets initialize for Silver Only first and then Silver + Gold
 # Silver Only configuration cannot work with 0-7
@@ -332,6 +333,15 @@ service vendor.imsdatadaemon /system/vendor/bin/imsdatadaemon
 #   user root
 #   group gps system qcom_diag diag log inet net_raw
 #   disabled
+
+on property:vold.decrypt=trigger_restart_framework
+   start cnss_diag
+
+service cnss_diag /system/vendor/bin/cnss_diag -q -f -t HELIUM
+   class main
+   user system
+   group system wifi inet diag
+   oneshot
 
 service vendor.imsrcsservice /system/vendor/bin/imsrcsd
     class main
