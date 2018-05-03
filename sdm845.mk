@@ -452,13 +452,13 @@ audio.parser.ip.buffer.size=262144
 PRODUCT_PROPERTY_OVERRIDES += \
 qcom.hw.aac.encoder=true
 
-# Enable A2DP offload
+# A2DP offload support
 PRODUCT_PROPERTY_OVERRIDES += \
-persist.bluetooth.a2dp_offload.enable=true
+ro.bluetooth.a2dp_offload.supported=true
 
-# Vendor property for enable A2DP offload
+# Disable A2DP offload
 PRODUCT_PROPERTY_OVERRIDES += \
-persist.vendor.bluetooth.a2dp_offload.enable=true
+persist.bluetooth.a2dp_offload.disabled=false
 
 # A2DP offload DSP supported encoder list
 PRODUCT_PROPERTY_OVERRIDES += \
