@@ -104,7 +104,7 @@ PRODUCT_PACKAGES += android.hardware.media.omx@1.0-impl
 
 # Codec2.0 system service and libs
 PRODUCT_PACKAGES += \
-    hardware.google.media.c2@1.0-service-software \
+    libmedia_codecserviceregistrant \
     libstagefright_ccodec \
     vendor.qti.media.c2@1.0-service \
 
