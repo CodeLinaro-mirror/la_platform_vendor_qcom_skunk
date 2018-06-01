@@ -107,6 +107,7 @@ PRODUCT_PACKAGES += \
     libmedia_codecserviceregistrant \
     libstagefright_ccodec \
     vendor.qti.media.c2@1.0-service \
+    vendor.qti.media.c2@1.0-service.rc
 
 PRODUCT_PACKAGES += fs_config_files
 
