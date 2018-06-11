@@ -476,3 +476,30 @@ PRODUCT_PACKAGES += \
 
 #Enable WIFI AWARE FEATURE
 WIFI_HIDL_FEATURE_AWARE := true
+
+# Required for VNDK enforcement
+IMS_RTP += vendor.qti.imsrtpservice@1.0_vendor
+IMS_RTP += vendor.qti.imsrtpservice@1.0_system
+
+PRODUCT_PACKAGES += $(IMS_RTP)
+
+# VNDK-LIBS
+# Below libs are added explicitly in PRODUCT PACKAGES beacuse
+# server(vendor) code is shipped as prebuilt and in customer
+# variant no module is dependent on these libraries and
+# compilation of vendor variant of these libraries will be
+# skipped.
+# Modules shiping HAL & Files with vendor module as prebuiilt
+# should add entry here
+
+VNDK_VENDOR_LIBS := vendor.qti.hardware.improvetouch.blobmanager@1.0.vendor
+VNDK_VENDOR_LIBS += vendor.qti.hardware.improvetouch.gesturemanager@1.0.vendor
+VNDK_VENDOR_LIBS += vendor.qti.hardware.improvetouch.touchcompanion@1.0.vendor
+VNDK_VENDOR_LIBS += vendor.display.color@1.0.vendor
+VNDK_VENDOR_LIBS += vendor.qti.hardware.qdutils_disp@1.0.vendor
+VNDK_VENDOR_LIBS += vendor.display.postproc@1.0.vendor
+VNDK_VENDOR_LIBS += vendor.qti.hardware.tui_comm@1.0.vendor
+VNDK_VENDOR_LIBS += com.qualcomm.qti.uceservice@2.0.vendor
+VNDK_VENDOR_LIBS += vendor.qti.ims.callinfo@1.0.vendor
+
+PRODUCT_PACKAGES += $(VNDK_VENDOR_LIBS)
