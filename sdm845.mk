@@ -176,6 +176,10 @@ PRODUCT_PACKAGES += \
     android.hardware.vibrator@1.0-impl \
     android.hardware.vibrator@1.0-service \
 
+# Widevine DRM
+PRODUCT_PACKAGES += \
+    android.hardware.drm@1.1-service.widevine \
+
 # Context hub HAL
 PRODUCT_PACKAGES += \
     android.hardware.contexthub@1.0-impl.generic \
