@@ -412,7 +412,7 @@ PRODUCT_COPY_FILES += \
 
 ##fluencetype can be "fluence" or "fluencepro" or "none"
 PRODUCT_PROPERTY_OVERRIDES += \
-ro.qc.sdk.audio.fluencetype=fluencepro\
+ro.vendor.audio.sdk.fluencetype=fluencepro\
 persist.audio.fluence.voicecall=true\
 persist.audio.fluence.voicerec=false\
 persist.audio.fluence.speaker=true
