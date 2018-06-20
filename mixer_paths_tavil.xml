@@ -485,6 +485,10 @@
         <ctl name="SLIMBUS_0_RX Audio Mixer MultiMedia1" value="1" />
     </path>
 
+    <path name="deep-buffer-playback speaker-safe">
+        <path name="deep-buffer-playback"/>
+    </path>
+
     <path name="deep-buffer-playback speaker-protected">
         <path name="deep-buffer-playback" />
     </path>
@@ -552,6 +556,10 @@
         <ctl name="SLIMBUS_0_RX Audio Mixer MultiMedia5" value="1" />
     </path>
 
+    <path name="low-latency-playback speaker-safe">
+        <path name="low-latency-playback"/>
+    </path>
+
     <path name="low-latency-playback speaker-protected">
         <path name="low-latency-playback" />
     </path>
@@ -617,6 +625,10 @@
 
     <path name="audio-ull-playback">
         <ctl name="SLIMBUS_0_RX Audio Mixer MultiMedia8" value="1" />
+    </path>
+
+    <path name="audio-ull-playback speaker-safe">
+        <path name="audio-ull-playback"/>
     </path>
 
     <path name="audio-ull-playback speaker-protected">
@@ -704,6 +716,10 @@
 
     <path name="compress-offload-playback">
         <ctl name="SLIMBUS_0_RX Audio Mixer MultiMedia4" value="1" />
+    </path>
+
+    <path name="compress-offload-playback speaker-safe">
+        <path name="compress-offload-playback"/>
     </path>
 
     <path name="compress-offload-playback speaker-protected">
@@ -1099,6 +1115,10 @@
 
     <path name="speaker">
         <path name="speaker-common" />
+    </path>
+
+    <path name="speaker-safe">
+        <path name="speaker-mono"/>
     </path>
 
     <path name="speaker-reverse">
@@ -1697,6 +1717,11 @@
         <path name="bt-a2dp" />
     </path>
 
+    <path name="speaker-safe-and-bt-a2dp">
+        <path name="speaker-safe"/>
+        <path name="bt-a2dp"/>
+    </path>
+
     <path name="deep-buffer-playback bt-a2dp">
         <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia1" value="1" />
     </path>
@@ -1733,6 +1758,25 @@
         <path name="audio-ull-playback" />
     </path>
 
+    <path name="deep-buffer-playback speaker-safe-and-bt-a2dp">
+        <path name="deep-buffer-playback bt-a2dp"/>
+        <path name="deep-buffer-playback speaker-safe"/>
+    </path>
+
+    <path name="compress-offload-playback speaker-safe-and-bt-a2dp">
+        <path name="compress-offload-playback bt-a2dp"/>
+        <path name="compress-offload-playback speaker-safe"/>
+    </path>
+
+    <path name="low-latency-playback speaker-safe-and-bt-a2dp">
+        <path name="low-latency-playback bt-a2dp"/>
+        <path name="low-latency-playback speaker-safe"/>
+    </path>
+
+    <path name="audio-ull-playback speaker-safe-and-bt-a2dp">
+        <path name="audio-ull-playback bt-a2dp"/>
+        <path name="audio-ull-playback speaker-safe"/>
+    </path>
 
 <!-- VoIP Rx settings -->
     <path name="audio-playback-voip">
