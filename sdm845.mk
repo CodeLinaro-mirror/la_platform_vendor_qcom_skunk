@@ -74,8 +74,12 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/seccomp/codec2.software.ext.policy:$(TARGET_COPY_OUT)/etc/seccomp_policy/codec2.software.ext.policy \
     $(LOCAL_PATH)/seccomp/codec2.vendor.ext.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/codec2.vendor.ext.policy \
 
-PRODUCT_BOOT_JARS += telephony-ext
-PRODUCT_PACKAGES += telephony-ext
+PRODUCT_BOOT_JARS += \
+    telephony-ext \
+    ims-ext-common
+PRODUCT_PACKAGES += \
+    telephony-ext \
+    ims-ext-common
 
 TARGET_ENABLE_QC_AV_ENHANCEMENTS := false
 
