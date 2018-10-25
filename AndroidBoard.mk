@@ -37,6 +37,7 @@ TARGET_KERNEL_MAKE_ENV += HOSTAR=$$(pwd)/prebuilts/gcc/linux-x86/host/x86_64-lin
 TARGET_KERNEL_MAKE_ENV += HOSTLD=$$(pwd)/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.15-4.8/bin/x86_64-linux-ld
 TARGET_KERNEL_MAKE_ENV += HOSTCFLAGS="-I/usr/include -I/usr/include/x86_64-linux-gnu -L/usr/lib -L/usr/lib/x86_64-linux-gnu"
 TARGET_KERNEL_MAKE_ENV += HOSTLDFLAGS="-L/usr/lib -L/usr/lib/x86_64-linux-gnu"
+TARGET_KERNEL_MAKE_ENV += PERL=/usr/bin/perl
 
 include $(TARGET_KERNEL_SOURCE)/AndroidKernel.mk
 $(TARGET_PREBUILT_KERNEL): $(DTC) $(UFDT_APPLY_OVERLAY)
