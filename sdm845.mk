@@ -108,12 +108,15 @@ PRODUCT_COPY_FILES += device/qcom/sdm845/media_codecs_performance.xml:$(TARGET_C
 
 PRODUCT_PACKAGES += android.hardware.media.omx@1.0-impl
 
+PRODUCT_PROPERTY_OVERRIDES += \
+    debug.media.codec2=2
+
 # Codec2.0 system service and libs
 PRODUCT_PACKAGES += \
-    libmedia_codecserviceregistrant \
-    libstagefright_ccodec \
     vendor.qti.media.c2@1.0-service \
-    vendor.qti.media.c2@1.0-service.rc
+    vendor.qti.media.c2@1.0-service.rc \
+    android.hardware.media.c2@1.0-service \
+    android.hardware.media.c2@1.0-service.rc
 
 # Codec2.0 SW components
 PRODUCT_PACKAGES += \
