@@ -51,4 +51,13 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
             <instance>software</instance>
         </interface>
     </hal>
+    <hal format="hidl">
+        <name>hardware.google.media.c2</name>
+        <transport>hwbinder</transport>
+        <version>1.0</version>
+        <interface>
+            <name>IComponentStore</name>
+            <instance>software</instance>
+        </interface>
+    </hal>
 </manifest>

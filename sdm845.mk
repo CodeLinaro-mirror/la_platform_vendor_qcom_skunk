@@ -113,6 +113,8 @@ PRODUCT_PROPERTY_OVERRIDES += \
 
 # Codec2.0 system service and libs
 PRODUCT_PACKAGES += \
+    libmedia_codecserviceregistrant \
+    libstagefright_ccodec \
     vendor.qti.media.c2@1.0-service \
     vendor.qti.media.c2@1.0-service.rc \
     android.hardware.media.c2@1.0-service \
