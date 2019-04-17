@@ -186,3 +186,10 @@ TARGET_ENABLE_MEDIADRM_64 := true
 #Flag to enable System SDK Requirements.
 #All vendor APK will be compiled against system_current API set.
 BOARD_SYSTEMSDK_VERSIONS:=28
+
+#################################################################################
+# This is the End of BoardConfig.mk file.
+# Now, Pickup BT Board.mk files:
+#################################################################################
+-include vendor/qcom/defs/board-defs/legacy/bt*.mk
+#################################################################################

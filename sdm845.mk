@@ -559,3 +559,10 @@ VNDK_VENDOR_LIBS += com.qualcomm.qti.uceservice@2.0.vendor
 VNDK_VENDOR_LIBS += vendor.qti.ims.callinfo@1.0.vendor
 
 PRODUCT_PACKAGES += $(VNDK_VENDOR_LIBS)
+
+###################################################################################
+# This is the End of target.mk file.
+# Now, Pickup BT vendor product.mk files:
+###################################################################################
+$(call inherit-product-if-exists, vendor/qcom/defs/product-defs/legacy/bt*.mk)
+###################################################################################
