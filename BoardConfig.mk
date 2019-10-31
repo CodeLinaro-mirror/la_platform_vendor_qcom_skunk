@@ -190,3 +190,4 @@ BOARD_SYSTEMSDK_VERSIONS:=28
 #################################################################################
 -include vendor/qcom/defs/board-defs/legacy/bt*.mk
 #################################################################################
+include device/qcom/sepolicy/SEPolicy.mk
