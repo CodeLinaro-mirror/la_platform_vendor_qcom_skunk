@@ -169,6 +169,10 @@ PRODUCT_HOST_PACKAGES += \
 #Boot control HAL test app
 PRODUCT_PACKAGES_DEBUG += bootctl
 
+#Healthd packages
+PRODUCT_PACKAGES += \
+    libhealthd.msm
+
 DEVICE_MANIFEST_FILE := device/qcom/sdm845/manifest.xml
 DEVICE_MATRIX_FILE   := device/qcom/common/compatibility_matrix.xml
 DEVICE_FRAMEWORK_MANIFEST_FILE := device/qcom/sdm845/framework_manifest.xml
