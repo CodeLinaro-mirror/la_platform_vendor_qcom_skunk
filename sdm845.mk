@@ -117,6 +117,8 @@ PRODUCT_PACKAGES += \
     libsfplugin_ccodec \
     libmedia_codecserviceregistrant \
     libstagefright_ccodec \
+    libcodec2_vndk.vendor \
+    libcodec2_hidl@1.0.vendor \
     vendor.qti.media.c2@1.0-service \
     vendor.qti.media.c2@1.0-service.rc \
     android.hardware.media.c2@1.0-service \
