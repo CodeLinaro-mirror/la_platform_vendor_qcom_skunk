@@ -181,6 +181,9 @@ TARGET_ENABLE_MEDIADRM_64 := true
 #All vendor APK will be compiled against system_current API set.
 BOARD_SYSTEMSDK_VERSIONS:=28
 
+#Disable prebuilt ELF check
+BUILD_BROKEN_PREBUILT_ELF_FILES := true
+
 #################################################################################
 # This is the End of BoardConfig.mk file.
 # Now, Pickup BT Board.mk files:
