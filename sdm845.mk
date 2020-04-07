@@ -46,6 +46,8 @@ ifeq ($(ENABLE_VENDOR_IMAGE), true)
 
 endif
 TARGET_KERNEL_VERSION := 4.9
+KERNEL_LLVM_SUPPORT := true
+KERNEL_SD_LLVM_SUPPORT := true
 
 TARGET_USES_NQ_NFC := false
 ifeq ($(TARGET_USES_NQ_NFC),true)
