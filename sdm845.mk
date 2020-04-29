@@ -122,7 +122,9 @@ PRODUCT_PACKAGES += \
     vendor.qti.media.c2@1.0-service \
     vendor.qti.media.c2@1.0-service.rc \
     android.hardware.media.c2@1.0-service \
-    android.hardware.media.c2@1.0-service.rc
+    android.hardware.media.c2@1.0-service.rc \
+    codec2.vendor.base.policy \
+    codec2.vendor.ext.policy \
 
 # Codec2.0 SW components
 PRODUCT_PACKAGES += \
