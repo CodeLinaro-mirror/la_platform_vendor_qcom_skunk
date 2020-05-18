@@ -125,6 +125,7 @@ PRODUCT_PACKAGES += \
     android.hardware.media.c2@1.0-service.rc \
     codec2.vendor.base.policy \
     codec2.vendor.ext.policy \
+    libavservices_minijail_vendor \
 
 # Codec2.0 SW components
 PRODUCT_PACKAGES += \
