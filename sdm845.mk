@@ -1,3 +1,5 @@
+ALLOW_MISSING_DEPENDENCIES := true
+
 # Default A/B configuration.
 ENABLE_AB ?= true
 # By default this target is OTA config, so set the default shipping
@@ -97,6 +99,21 @@ TARGET_USES_QCOM_BSP := false
 # RRO configuration
 TARGET_USES_RRO := true
 
+ifneq ($(wildcard kernel/msm-4.9),)
+    TARGET_KERNEL_VERSION := 4.9
+    $(warning "Build with 4.9 kernel.")
+else
+    $(warning "Unknown kernel")
+endif
+
+ifeq ($(TARGET_KERNEL_VERSION), 4.9)
+#Enable llvm support for kernel
+KERNEL_LLVM_SUPPORT := true
+
+#Enable sd-llvm support for kernel
+KERNEL_SD_LLVM_SUPPORT := true
+endif
+
 TARGET_KERNEL_VERSION := 4.9
 
 # default is nosdcard, S/W button enabled in resource
@@ -143,12 +160,6 @@ PRODUCT_HOST_PACKAGES += \
 
 #Boot control HAL test app
 PRODUCT_PACKAGES_DEBUG += bootctl
-
-PRODUCT_STATIC_BOOT_CONTROL_HAL := \
-    bootctrl.sdm845 \
-    librecovery_updater_msm \
-    libz \
-    libcutils
 
 PRODUCT_PACKAGES += \
     update_engine_sideload
