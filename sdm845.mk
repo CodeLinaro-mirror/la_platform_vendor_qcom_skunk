@@ -99,6 +99,12 @@ TARGET_USES_RRO := true
 
 TARGET_KERNEL_VERSION := 4.9
 
+#Enable llvm support for kernel
+KERNEL_LLVM_SUPPORT := true
+
+#Enable sd-llvm support for kernel
+KERNEL_SD_LLVM_SUPPORT := true
+
 # default is nosdcard, S/W button enabled in resource
 PRODUCT_CHARACTERISTICS := nosdcard
 
@@ -143,12 +149,6 @@ PRODUCT_HOST_PACKAGES += \
 
 #Boot control HAL test app
 PRODUCT_PACKAGES_DEBUG += bootctl
-
-PRODUCT_STATIC_BOOT_CONTROL_HAL := \
-    bootctrl.sdm845 \
-    librecovery_updater_msm \
-    libz \
-    libcutils
 
 PRODUCT_PACKAGES += \
     update_engine_sideload
