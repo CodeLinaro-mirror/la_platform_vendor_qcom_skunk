@@ -539,6 +539,10 @@ PRODUCT_PACKAGES += \
 	android.hardware.audio.effect@4.0 \
 	android.hardware.audio.effect@4.0-impl
 
+PRODUCT_PACKAGES += android.hardware.keymaster@3.0.vendor
+PRODUCT_PACKAGES += android.hardware.keymaster@4.0.vendor
+PRODUCT_PACKAGES += android.hardware.gatekeeper@1.0.vendor
+
 # ---- Audio End -----------------------------------------------------------
 
 #Enable WIFI AWARE FEATURE
