@@ -32,7 +32,6 @@ PRODUCT_BUILD_USERDATA_IMAGE := true
 # building the OTA package. We'll build this at a later step. We also don't
 # need to build the OTA tools package (we'll use the one from the system build).
 TARGET_SKIP_OTA_PACKAGE := true
-TARGET_SKIP_OTATOOLS_PACKAGE := true
 
 
 ifneq ($(strip $(BOARD_DYNAMIC_PARTITION_ENABLE)),true)
