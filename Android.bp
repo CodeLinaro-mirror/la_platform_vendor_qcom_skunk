@@ -1,0 +1,5 @@
+cc_library_shared {
+    name: "vendor.qti.qesdsys-ndk_platform",
+    owner: "qti",
+    vendor: true,
+}
