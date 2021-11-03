@@ -154,6 +154,12 @@ PRODUCT_PACKAGES += \
 endif
 
 DEVICE_MANIFEST_FILE := device/qcom/sdm845/manifest.xml
+ifeq ($(PLATFORM_VERSION),$(filter $(PLATFORM_VERSION), 12 S))
+DEVICE_MANIFEST_FILE += device/qcom/sdm845/manifest_api31.xml
+else
+DEVICE_MANIFEST_FILE += device/qcom/sdm845/manifest_api30.xml
+endif
+
 ifeq ($(ENABLE_AB), true)
 DEVICE_MANIFEST_FILE += device/qcom/sdm845/manifest_ab.xml
 endif
@@ -237,9 +243,11 @@ ifneq ($(strip $(TARGET_USES_RRO)),true)
 DEVICE_PACKAGE_OVERLAYS += device/qcom/sdm845/overlay
 endif
 
+ifneq ($(PLATFORM_VERSION),$(filter $(PLATFORM_VERSION), 12 S))
 #VR
 PRODUCT_PACKAGES += android.hardware.vr@1.0-impl \
                     android.hardware.vr@1.0-service
+endif
 
 TARGET_SCVE_DISABLED := true
 #TARGET_USES_QTIC := false
