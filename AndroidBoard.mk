@@ -62,6 +62,18 @@ $(TARGET_PREBUILT_KERNEL): $(DTC) $(UFDT_APPLY_OVERLAY)
 $(INSTALLED_KERNEL_TARGET): $(TARGET_PREBUILT_KERNEL) | $(ACP)
 	$(transform-prebuilt-to-target)
 
+# Runtime Resource Overlay package definition
+include $(CLEAR_VARS)
+
+LOCAL_VENDOR_MODULE := true
+LOCAL_CERTIFICATE := platform
+LOCAL_MANIFEST_FILE := resource-overlay/Frameworks/AndroidManifest.xml
+LOCAL_RESOURCE_DIR := $(LOCAL_PATH)/resource-overlay/Frameworks/res
+LOCAL_PACKAGE_NAME := FrameworksResTarget
+LOCAL_SDK_VERSION := current
+
+include $(BUILD_RRO_PACKAGE)
+
 #----------------------------------------------------------------------
 # Copy additional target-specific files
 #----------------------------------------------------------------------
