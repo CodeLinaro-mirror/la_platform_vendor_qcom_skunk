@@ -96,6 +96,10 @@ TARGET_USES_QCOM_BSP := false
 # RRO configuration
 TARGET_USES_RRO := true
 
+# Add Runtime Resource Overlay package
+PRODUCT_PACKAGES += \
+    FrameworksResTarget
+
 TARGET_KERNEL_VERSION := 4.9
 
 #Enable llvm support for kernel
