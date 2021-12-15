@@ -294,6 +294,11 @@ PRODUCT_PROPERTY_OVERRIDES += \
 PRODUCT_PROPERTY_OVERRIDES += \
     ro.netflix.bsp_rev=Q845-14477-1
 
+ifeq ($(PLATFORM_VERSION),$(filter $(PLATFORM_VERSION), 12 S))
+PRODUCT_PROPERTY_OVERRIDES += ro.soc.manufacturer=QTI
+PRODUCT_PROPERTY_OVERRIDES += ro.soc.model=SDM845
+endif
+
 ###################################################################################
 # This is the End of target.mk file.
 # Now, Pickup other split product.mk files:
