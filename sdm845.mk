@@ -96,6 +96,10 @@ TARGET_USES_QCOM_BSP := false
 # RRO configuration
 TARGET_USES_RRO := true
 
+# Add Runtime Resource Overlay package
+PRODUCT_PACKAGES += \
+    FrameworksResTarget
+
 TARGET_KERNEL_VERSION := 4.9
 
 #Enable llvm support for kernel
@@ -200,10 +204,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.software.midi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.midi.xml
 
-# High performance VR feature
-PRODUCT_COPY_FILES += \
-    frameworks/native/data/etc/android.hardware.vr.high_performance.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.vr.high_performance.xml
-
 # Kernel modules install path
 KERNEL_MODULES_INSTALL := dlkm
 KERNEL_MODULES_OUT := out/target/product/$(PRODUCT_NAME)/$(KERNEL_MODULES_INSTALL)/lib/modules
@@ -236,10 +236,6 @@ PRODUCT_VENDOR_MOVE_ENABLED := true
 ifneq ($(strip $(TARGET_USES_RRO)),true)
 DEVICE_PACKAGE_OVERLAYS += device/qcom/sdm845/overlay
 endif
-
-#VR
-PRODUCT_PACKAGES += android.hardware.vr@1.0-impl \
-                    android.hardware.vr@1.0-service
 
 TARGET_SCVE_DISABLED := true
 #TARGET_USES_QTIC := false
@@ -285,6 +281,9 @@ PRODUCT_PROPERTY_OVERRIDES += \
 # Target specific Netflix custom property
 PRODUCT_PROPERTY_OVERRIDES += \
     ro.netflix.bsp_rev=Q845-14477-1
+
+PRODUCT_PROPERTY_OVERRIDES += ro.soc.manufacturer=QTI
+PRODUCT_PROPERTY_OVERRIDES += ro.soc.model=SDM845
 
 ###################################################################################
 # This is the End of target.mk file.
